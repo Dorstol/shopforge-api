@@ -3,7 +3,7 @@ name = "shopforge-api-backend"
 version = "0.1.0"
 description = "ShopForge API — FastAPI backend for an online store (auth, catalog, cart, Stripe payments)"
 authors = [
-    {name = "Dorstol",email = "olehsofronov@gmail.com"}
+    {name = "Dorstol"}
 ]
 readme = "README.md"
 requires-python = ">=3.12, <4.0"
